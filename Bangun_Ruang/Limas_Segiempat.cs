@@ -6,9 +6,9 @@ namespace Bangun_Ruang
 {
     internal class Limas_Segiempat
     {
-        public double luas(double pa, double la, double a, double t)
+        public double luas(double ps, double ls, double a, double t)
         {
-            return (pa * la) + (4 * (0.5 * a * t));
+            return (ps * ls) + (4 * (0.5 * a * t));
         }
 
         public double volume(double pa, double la, double tl)
