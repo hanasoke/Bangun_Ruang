@@ -8,7 +8,7 @@
             Balok balok = new Balok();
             Prisma prisma = new Prisma();
             Limas_Segitiga limas_segitiga = new Limas_Segitiga();
-            Limas_Segiempat limas_Segiempat = new Limas_Segiempat();
+            Limas_Segiempat limas_segiempat = new Limas_Segiempat();
 
             Console.WriteLine("==== List Bangun Ruang ====");
 
@@ -111,7 +111,7 @@
                             double luas = limas_segitiga.luas(a, t);
                             Console.WriteLine($"Luas Limas Segitiga : {luas} cm");
                         }
-                        else if(choose == "volume")
+                        else if (choose == "volume")
                         {
                             Console.Write("Masukkan ukuran alas segitiga : ");
                             double a = Convert.ToDouble(Console.ReadLine());
@@ -124,7 +124,7 @@
                         }
                         break;
                     case 5:
-                        if(choose == "luas")
+                        if (choose == "luas")
                         {
                             Console.Write("Masukkan ukuran panjang sisi : ");
                             double ps = Convert.ToDouble(Console.ReadLine());
@@ -132,6 +132,17 @@
                             double ls = Convert.ToDouble(Console.ReadLine());
                             Console.Write("Masukkan ukuran alas segitiga : ");
                             double a = Convert.ToDouble(Console.ReadLine());
+                            Console.Write("Masukkan ukuran tinggi segitiga : ");
+                            double t = Convert.ToDouble(Console.ReadLine());
+                            double luas = limas_segiempat.luas(ps, ls, a, t);
+                            Console.WriteLine($"Luas Limas Segiempat : {luas} cm");
+                        }
+                        else if (choose == "keliling")
+                        {
+                            Console.Write("Masukkan ukuran panjang alas : ");
+                            double pa = Convert.ToDouble(Console.ReadLine());
+                            Console.Write("Masukkan ukuran lebar alas : ");
+                            double la = Convert.ToDouble(Console.ReadLine());
 
                         }
                         break;
