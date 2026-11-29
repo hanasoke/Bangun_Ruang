@@ -137,13 +137,16 @@
                             double luas = limas_segiempat.luas(ps, ls, a, t);
                             Console.WriteLine($"Luas Limas Segiempat : {luas} cm");
                         }
-                        else if (choose == "keliling")
+                        else if (choose == "volume")
                         {
                             Console.Write("Masukkan ukuran panjang alas : ");
                             double pa = Convert.ToDouble(Console.ReadLine());
                             Console.Write("Masukkan ukuran lebar alas : ");
                             double la = Convert.ToDouble(Console.ReadLine());
-
+                            Console.Write("Masukkan ukuran tinggi lima : ");
+                            double tl = Convert.ToDouble(Console.ReadLine());
+                            double volume = limas_segiempat.volume(pa, la, tl);
+                            Console.WriteLine($"Volume Limas Segiempat : {volume} cm");
                         }
                         break;
                 }
