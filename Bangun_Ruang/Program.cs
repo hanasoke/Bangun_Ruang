@@ -194,7 +194,13 @@
                             double luas = limas_segienam.luas(s, a, t);
                             Console.WriteLine($"Luas Limas Segienam : {luas}");
                         }
-                        break; 
+                        break;
+                    case 8:
+                        if (choose == "luas")
+                        {
+                            Console.Write("Masukkan ukuran jari - jari tabung : ");
+                        }
+                        break;
                 }
             }
            
