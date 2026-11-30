@@ -164,7 +164,12 @@
                         }
                         else if (choose == "volume")
                         {
-
+                            Console.Write("Masukkan ukuran sisi : ");
+                            double s = Convert.ToDouble(Console.ReadLine());
+                            Console.Write("Masukkan ukuran tinggi limas : ");
+                            double tl = Convert.ToDouble(Console.ReadLine());
+                            double volume = limas_segilima.volume(s, tl);
+                            Console.WriteLine($"Volume Limas Segilima : {volume} cm");
                         }
 
                         break;
