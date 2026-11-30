@@ -9,6 +9,7 @@
             Prisma prisma = new Prisma();
             Limas_Segitiga limas_segitiga = new Limas_Segitiga();
             Limas_Segiempat limas_segiempat = new Limas_Segiempat();
+            Limas_Segilima limas_segilima = new Limas_Segilima();
 
             Console.WriteLine("==== List Bangun Ruang ====");
 
@@ -148,6 +149,24 @@
                             double volume = limas_segiempat.volume(pa, la, tl);
                             Console.WriteLine($"Volume Limas Segiempat : {volume} cm");
                         }
+                        break;
+                    case 6:
+                        if (choose == "luas")
+                        {
+                            Console.Write("Masukkan ukuran sisi : ");
+                            double s = Convert.ToDouble(Console.ReadLine());
+                            Console.Write("Masukkan ukuran alas segitiga : ");
+                            double a = Convert.ToDouble(Console.ReadLine());
+                            Console.Write("Masukkan ukuran tinggi segitiga : ");
+                            double t = Convert.ToDouble(Console.ReadLine());
+                            double luas = limas_segilima.luas(s, a, t);
+                            Console.WriteLine($"Luas Limas Segilima : {luas} cm");
+                        }
+                        else if (choose == "volume")
+                        {
+
+                        }
+
                         break;
                 }
             }
