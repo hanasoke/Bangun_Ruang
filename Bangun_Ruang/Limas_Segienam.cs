@@ -6,14 +6,14 @@ namespace Bangun_Ruang
 {
     internal class Limas_Segienam
     {
-        public double luas(double s, double a, double t)
+        public double luas(double s, double a, double tl)
         {
-            return (2.598 * s * s) + (6 * (0.5 * a * t));
+            return (2.598 * s * s) + (6 * (0.5 * a * tl));
         }
 
-        public double volume(double s, double t)
+        public double volume(double s, double tl)
         {
-            return 0.33 * (2.598 * s * s) * t;
+            return 0.33 * (2.598 * s * s) * tl;
         }
     }
 }

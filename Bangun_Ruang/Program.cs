@@ -10,6 +10,7 @@
             Limas_Segitiga limas_segitiga = new Limas_Segitiga();
             Limas_Segiempat limas_segiempat = new Limas_Segiempat();
             Limas_Segilima limas_segilima = new Limas_Segilima();
+            Limas_Segienam limas_segienam = new Limas_Segienam();
 
             Console.WriteLine("==== List Bangun Ruang ====");
 
@@ -172,6 +173,28 @@
                             Console.WriteLine($"Volume Limas Segilima : {volume} cm");
                         }
                         break;
+                    case 7:
+                        if (choose == "volume")
+                        {
+                            Console.Write("Masukkan ukuran sisi : ");
+                            double s = Convert.ToDouble(Console.ReadLine());
+                            Console.Write("Masukkan ukuran tinggi limas : ");
+                            double tl = Convert.ToDouble(Console.ReadLine());
+                            double volume = limas_segienam.volume(s, tl);
+                            Console.WriteLine($"Volume Limas Segienam : {volume} cm");
+                        }
+                        else if (choose == "luas")
+                        {
+                            Console.Write("Masukkan ukuran sisi : ");
+                            double s = Convert.ToDouble(Console.ReadLine());
+                            Console.Write("Masukkan ukuran alas segitiga : ");
+                            double a = Convert.ToDouble(Console.ReadLine());
+                            Console.Write("Masukkan ukuran tinggi segitiga : ");
+                            double t = Convert.ToDouble(Console.ReadLine());
+                            double luas = limas_segienam.luas(s, a, t);
+                            Console.WriteLine($"Luas Limas Segienam : {luas}");
+                        }
+                        break; 
                 }
             }
            
