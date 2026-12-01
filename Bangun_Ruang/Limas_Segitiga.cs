@@ -13,7 +13,7 @@ namespace Bangun_Ruang
 
         public double volume(double a, double t, double tl)
         {
-            return 0.33 * (0.5 * a * t) * tl;
+            return (1.0 / 3.0) * (0.5 * a * t) * tl;
         }
     }
 }
