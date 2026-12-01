@@ -15,6 +15,7 @@ namespace Bangun_Ruang
             Limas_Segienam limas_segienam = new Limas_Segienam();
             Tabung tabung = new Tabung();
             Kerucut kerucut = new Kerucut();
+            Bola bola = new Bola();
 
             Console.WriteLine("==== List Bangun Ruang ====");
 
@@ -241,6 +242,24 @@ namespace Bangun_Ruang
                             double volume = kerucut.volume(r, t);
                             Console.WriteLine($"Volume Kerucut : {volume} cm");
                         }
+                        break;
+                    case 10:
+                        if (choose == "luas")
+                        {
+                            Console.Write("Masukkan ukuran jari - jari bola : ");
+                            double r = Convert.ToDouble(Console.ReadLine());
+                            double luas = bola.luas(r);
+                            Console.WriteLine($"Luas Bola : {luas} cm");
+
+                        }
+                        else if (choose == "volume")
+                        {
+                            Console.Write("Masukkan ukuran jari - jari bola : ");
+                            double r = Convert.ToDouble(Console.ReadLine());
+                            double volume = bola.volume(r);
+                            Console.WriteLine($"Volume Bola : {volume} cm");
+                        }
+
                         break;
                             
                 }
