@@ -1,4 +1,6 @@
-﻿namespace Bangun_Ruang
+﻿using Bangun_Ruangs;
+
+namespace Bangun_Ruang
 {
     internal class Program
     {
@@ -11,6 +13,7 @@
             Limas_Segiempat limas_segiempat = new Limas_Segiempat();
             Limas_Segilima limas_segilima = new Limas_Segilima();
             Limas_Segienam limas_segienam = new Limas_Segienam();
+            Tabung tabung = new Tabung();
 
             Console.WriteLine("==== List Bangun Ruang ====");
 
@@ -199,6 +202,20 @@
                         if (choose == "luas")
                         {
                             Console.Write("Masukkan ukuran jari - jari tabung : ");
+                            double r = Convert.ToDouble(Console.ReadLine());
+                            Console.Write("Masukkan ukuran tinggi tabung : ");
+                            double t = Convert.ToDouble(Console.ReadLine());
+                            double luas = tabung.luas(r, t);
+                            Console.WriteLine($"Luas Tabung : {luas} cm");
+                        }
+                        else if (choose == "volume")
+                        {
+                            Console.Write("Masukkan ukuran jari - jari tabung : ");
+                            double r = Convert.ToDouble(Console.ReadLine());
+                            Console.Write("Masukkan ukuran tinggi tabung : ");
+                            double t = Convert.ToDouble(Console.ReadLine());
+                            double volume = tabung.volume(r, t);
+                            Console.WriteLine($"Volume Tabung : {volume} cm");
                         }
                         break;
                 }
